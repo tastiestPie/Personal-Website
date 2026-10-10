@@ -8,7 +8,6 @@ export default function Home() {
       </div>
 
       <div>
-        <img src="20230519_171455.jpg"></img>
         <h3>I'm a programmer, software developer, and hobbist game developer.</h3>
       </div>
     </>
